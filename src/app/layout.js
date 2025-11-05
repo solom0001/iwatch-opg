@@ -20,7 +20,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-      // className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        // className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className="text-primary grid grid-cols-[1fr_minmax(0,1200px)_1fr] gap-0 bg-[linear-gradient(to_bottom_right,var(--color-secondary),var(--color-transit))] bg-no-repeat font-sans [&>*]:col-start-2"
       >
         {children}
       </body>
